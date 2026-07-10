@@ -1,5 +1,11 @@
 # Task 2: AutoML Framework Implementation
 
+## Intern Details
+
+- Intern ID: **[CITS2473]**
+- Full Name: **[Rupesh Singh]**
+- Duration: **[8 Weeks]**
+
 An end-to-end **AutoML (Automated Machine Learning) framework** that
 automatically preprocesses any tabular classification dataset, trains
 multiple candidate models, compares their accuracy, and selects the
